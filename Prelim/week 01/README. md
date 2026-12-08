@@ -1,0 +1,55 @@
+# README
+
+## Student Academic Dashboard
+
+### Project Information
+- *Subject:* Programming II
+- *Course:* Bachelor of Science in Information Technology
+- *Year Level:* First Year
+- *Section:* BSIT-1B
+- *Term:* Prelim
+- *Academic Year:* 2026-2027
+
+### Project Description
+The Student Academic Dashboard is a simple and responsive website created using HTML and CSS. It displays student information, enrolled subjects, academic overview, and class schedule.
+
+This project aims to apply the basic concepts of HTML and CSS in creating a student academic dashboard.
+
+### Features
+- Student Information
+- Academic Overview
+- Enrolled Subjects
+- Class Schedule
+- Navigation Menu
+- Responsive Web Design
+- Pink-Themed Interface
+
+### Technologies Used
+- HTML5
+- CSS3
+
+### Files Included
+- index.html – Contains the structure and content of the website.
+- style.css – Contains the design, layout, and styling of the website.
+- README.md – Contains the project description and information.
+
+### How to Run the Project
+1. Download or copy the project files.
+2. Save the HTML file as index.html.
+3. Save the CSS file as style.css.
+4. Make sure both files are in the same folder.
+5. Open index.html using a web browser.
+
+### Learning Objectives
+- Understand the basic structure of HTML.
+- Apply CSS styles to a webpage.
+- Create tables and navigation links.
+- Design a responsive website.
+- Improve basic web development skills.
+
+### Author
+Rufamae Paloc
+
+BSIT-1B  
+Programming II  
+Prelim – Academic Year 2026-2027

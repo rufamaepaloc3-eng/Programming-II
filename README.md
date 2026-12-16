@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Student Academic Dashboard
 
 ## Project Information
@@ -49,3 +50,6 @@ Rufamae Paloc
 Programming II
 Compose
 Write
+
+## Programming-II Project
+## Programming II Repository
